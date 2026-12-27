@@ -1,6 +1,6 @@
 # 星璃·世界书（xing-li-shi-jie-shu）
 
-导出日期：2026-12-26。全书 35 条。标记：canon=正史，rumor=传闻，pending=待主人定。
+导出日期：2026-12-27。全书 35 条。标记：canon=正史，rumor=传闻，pending=待主人定。
 
 ## 分卷 lier
 
