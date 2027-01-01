@@ -1,6 +1,6 @@
 # 星璃衣橱（xing-li-yi-chu）
 
-导出日期：2026-12-31。主人上传的衣服共 11 套；收藏（favoriteIds）：custom-5、classic-li、classic-xing、daily-shirt、custom-4。
+导出日期：2027-01-01。主人上传的衣服共 11 套；收藏（favoriteIds）：custom-5、classic-li、classic-xing、daily-shirt、custom-4。
 
 ## 主人上传的衣服
 
