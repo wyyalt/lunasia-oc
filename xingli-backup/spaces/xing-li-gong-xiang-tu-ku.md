@@ -1,12 +1,76 @@
-# 星璃共享图库（xing-li-gong-xiang-tu-ku）
+# 星璃共享图库（xing-li-gong-xiang-tu-ku）导出
 
-导出日期：2027-01-01。共 8 张图，标题与说明均为空（空间中未填写）。
+导出日期：2027-01-02（只读动作 listphotos，共 8 张，最新在前）
+说明：图片只记录路径，不导出图片本身。以下图片标题与说明均为空（空间内未填写）。
 
-- 图 #10：标题：（空）；说明：（空）；贡献者：主人（owner）；图片路径：./blobs/cGhvdG9zLzgwZDFjZDFkLTBlNzMtNDgwYi05ZWY1LTg0M2I1NzNkNzkzYi5qcGc（941×1672）；点心数：0；上传时间：2026-12-22T20:17:27.651Z
-- 图 #9：标题：（空）；说明：（空）；贡献者：主人（owner）；图片路径：./blobs/cGhvdG9zLzJjYjAxMDA0LTI1NTUtNDZjNS04MjAwLTNmOGZjNzlhNTMwMy5qcGc（941×1672）；点心数：0；上传时间：2026-12-22T20:15:47.268Z
-- 图 #8：标题：（空）；说明：（空）；贡献者：主人（owner）；图片路径：./blobs/cGhvdG9zLzNlOGI4NDVlLWVlN2EtNDA3ZC04Zjk0LTIxZmQwMTRkMmE3MC5qcGc（941×1672）；点心数：0；上传时间：2026-12-22T20:15:46.590Z
-- 图 #7：标题：（空）；说明：（空）；贡献者：主人（owner）；图片路径：./blobs/cGhvdG9zL2I1ZTA1ZDgxLWIyODUtNGNmYy05YzYzLTQ0OGQzM2UxOGM4Ni5qcGc（1152×2048）；点心数：0；上传时间：2026-12-22T20:14:33.503Z
-- 图 #6：标题：（空）；说明：（空）；贡献者：主人（owner）；图片路径：./blobs/cGhvdG9zL2I5ZDdiOTIwLWNiYjItNDQ4Ny1iMWI0LTQ5OTM0OGJjZTUwOS5qcGc（941×1672）；点心数：0；上传时间：2026-12-22T20:14:32.747Z
-- 图 #3：标题：（空）；说明：（空）；贡献者：主人（owner）；图片路径：./blobs/cGhvdG9zL2NhYTIzZTIxLTIyM2QtNDNlNi1hNDM0LWQ2ZWUzOWVmN2JlMS5qcGc（941×1672）；点心数：0；上传时间：2026-12-21T19:52:52.589Z
-- 图 #2：标题：（空）；说明：（空）；贡献者：主人（owner）；图片路径：./blobs/cGhvdG9zL2E5MjVjMDIzLTIzOGUtNDQ5My05MTc4LTI5YWE2ODQ5MTZmMy5qcGc（941×1672）；点心数：0；上传时间：2026-12-21T19:52:52.042Z
-- 图 #1：标题：（空）；说明：（空）；贡献者：主人（owner）；图片路径：./blobs/cGhvdG9zL2FkODE1OTE5LTk2ZTAtNGY5MC1hNGRlLWVmZDM0MDI0YjVlYS5qcGc（941×1672）；点心数：0；上传时间：2026-12-21T19:52:51.530Z
+## 图 #10
+- 标题：（空）
+- 说明：（空）
+- 贡献者：主人（owner）
+- 图片路径：photos/80d1cd1d-0e73-480b-9ef5-843b573d793b.jpg
+- 尺寸：941×1672
+- 上传时间：2026-12-22T20:17:27.651Z
+- 点心数：0
+
+## 图 #9
+- 标题：（空）
+- 说明：（空）
+- 贡献者：主人（owner）
+- 图片路径：photos/2cb01004-2555-46c5-8200-3f8fc79a5303.jpg
+- 尺寸：941×1672
+- 上传时间：2026-12-22T20:15:47.268Z
+- 点心数：0
+
+## 图 #8
+- 标题：（空）
+- 说明：（空）
+- 贡献者：主人（owner）
+- 图片路径：photos/3e8b845e-ee7a-407d-8f94-21fd014d2a70.jpg
+- 尺寸：941×1672
+- 上传时间：2026-12-22T20:15:46.590Z
+- 点心数：0
+
+## 图 #7
+- 标题：（空）
+- 说明：（空）
+- 贡献者：主人（owner）
+- 图片路径：photos/b5e05d81-b285-4cfc-9c63-448d33e18c86.jpg
+- 尺寸：1152×2048
+- 上传时间：2026-12-22T20:14:33.503Z
+- 点心数：0
+
+## 图 #6
+- 标题：（空）
+- 说明：（空）
+- 贡献者：主人（owner）
+- 图片路径：photos/b9d7b920-cbb2-4487-b1b4-499348bce509.jpg
+- 尺寸：941×1672
+- 上传时间：2026-12-22T20:14:32.747Z
+- 点心数：0
+
+## 图 #3
+- 标题：（空）
+- 说明：（空）
+- 贡献者：主人（owner）
+- 图片路径：photos/caa23e21-223d-43e6-a434-d6ee39ef7be1.jpg
+- 尺寸：941×1672
+- 上传时间：2026-12-21T19:52:52.589Z
+- 点心数：0
+
+## 图 #2
+- 标题：（空）
+- 说明：（空）
+- 贡献者：主人（owner）
+- 图片路径：photos/a925c023-238e-4493-9178-29aa684916f3.jpg
+- 尺寸：941×1672
+- 上传时间：2026-12-21T19:52:52.042Z
+- 点心数：0
+
+## 图 #1
+- 标题：（空）
+- 说明：（空）
+- 贡献者：主人（owner）
+- 图片路径：photos/ad815919-96e0-4f90-a4de-efd34024b5ea.jpg
+- 尺寸：941×1672
+- 上传时间：2026-12-21T19:52:51.530Z
+- 点心数：0
